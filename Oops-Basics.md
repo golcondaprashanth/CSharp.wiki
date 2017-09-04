@@ -1,5 +1,5 @@
 
-**Constructor **
+**Constructor**
 
 A constructor that takes no parameters is called a default constructor. Default constructors are invoked whenever an object is instantiated by using the new operator and no arguments are provided.
 
